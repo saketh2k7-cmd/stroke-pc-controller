@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+gyro_cert.pem
+gyro_key.pem
